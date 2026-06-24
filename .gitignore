@@ -1,0 +1,51 @@
+# ───────────────────────────── Environment / secrets ─────────────────────────
+# Never commit real env files; commit the *.env.example templates instead.
+.env
+.env.local
+.env.*.local
+*/.env
+*/.env.local
+
+# ───────────────────────────── Node.js (backend + frontend) ──────────────────
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs
+*.log
+
+# Frontend build output
+dist/
+dist-ssr/
+*.local
+
+# ───────────────────────────── Python (Python-service) ───────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ───────────────────────────── Generated artifacts ───────────────────────────
+# PDF reports produced by the Python service
+*.pdf
+
+# ───────────────────────────── Editors / OS ──────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
